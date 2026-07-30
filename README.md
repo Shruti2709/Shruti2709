@@ -1,21 +1,73 @@
 # Hi, I'm Shruti Pandey 👋
 
-Full Stack Developer specializing in the MERN stack.  
-Currently in my 3rd year of B.Tech CSE at JSS Academy, Noida.
+**Full Stack MERN Developer** | B.Tech CSE (4th Year) at **JSS Academy of Technical Education, Noida**
 
-## 🚀 Projects
-- **[Imagify](https://github.com/Shruti2709/Imagify)** — AI image generator with Razorpay payments (MERN)
-- **[Wanderlust](https://github.com/Shruti2709/Wanderlust)** — Full-stack travel listing platform (MERN)
-- **[Job Portal](https://github.com/Shruti2709/job-portal)** — Role-based job portal with recruiter & applicant dashboards
-
-## 🛠️ Tech Stack
-JavaScript • React.js • Node.js • Express.js • MongoDB • REST APIs • JWT • Razorpay • Git
-
-## 📊 DSA
-Solved **500+ problems** on LeetCode & GeeksForGeeks
-
-## 📫 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/shruti-pandey-8986952a6/)
+I'm passionate about building scalable full-stack web applications and solving real-world problems using the MERN stack. I enjoy creating responsive, user-friendly applications while continuously improving my problem-solving and development skills.
 
 ---
-🔍 Open to internship and job opportunities in Full Stack / MERN Development
+
+## 🚀 Featured Projects
+
+### 🎓 CampusFlow
+
+A full-stack MERN campus management and placement portal with role-based dashboards for Students, Recruiters, and Placement Administrators.
+
+**Features:** Placement Drive Management • Company & Student Management • Interview Scheduling • Complaint Management • Lost & Found • Campus Events • JWT Authentication • Role-Based Access Control
+
+**🔗 Repository:** https://github.com/Shruti2709/CampusFlow
+
+---
+
+### 🎨 Imagify
+
+AI-powered image generation platform with secure authentication and Razorpay payment integration.
+
+**🔗 Repository:** https://github.com/Shruti2709/Imagify
+
+---
+
+### 🌍 Wanderlust
+
+Full-stack travel listing platform with authentication, property listings, reviews, image uploads, and CRUD operations.
+
+**🔗 Repository:** https://github.com/Shruti2709/Wanderlust
+
+---
+
+### 💼 Job Portal
+
+Role-based recruitment platform with separate recruiter and applicant dashboards, secure authentication, and job application management.
+
+**🔗 Repository:** https://github.com/Shruti2709/job-portal
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** JavaScript, HTML5, CSS3
+
+**Frontend:** React.js, Vite, Bootstrap
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB, Mongoose
+
+**Tools & Technologies:** REST APIs, JWT Authentication, Git, GitHub, Postman, Razorpay
+
+---
+
+## 📊 Data Structures & Algorithms
+
+* Solved **500+ problems** on **LeetCode** and **GeeksforGeeks**.
+* Strong foundation in Data Structures, Algorithms, and Problem Solving.
+
+---
+
+## 📫 Connect With Me
+
+* **GitHub:** https://github.com/Shruti2709
+* **LinkedIn:** https://www.linkedin.com/in/shruti-pandey-8986952a6/
+
+---
+
+✨ **Actively seeking Software Development Engineer (SDE), Full Stack Developer, and MERN Stack Developer internship and full-time opportunities.**
